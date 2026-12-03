@@ -10,6 +10,10 @@ from valuation import quick as Q
 
 T = pd.Timestamp
 TODAY = T(date.today())
+# the last quarter end that is already filed (+30 days) and still fresh (< 270 days), on ANY day:
+# (today − 45 days)'s quarter, minus one. 03/12/2026 → 30/09/2026. The old
+# "(today − 60).to_period('Q').end_time" gave 31/12/2026 in December: a future quarter.
+LAST = ((TODAY - pd.Timedelta(days=45)).to_period("Q") - 1).end_time.normalize()
 
 
 def quarters(last_end: pd.Timestamp, n=4, value=6e9, lag=30):
@@ -27,7 +31,7 @@ def quarters(last_end: pd.Timestamp, n=4, value=6e9, lag=30):
 
 def test_ni_ttm_fresh_sum_of_four_quarters():
     end = TODAY.normalize()
-    last = (end - pd.Timedelta(days=60)).to_period("Q").end_time.normalize()
+    last = LAST
     ni, pe_end = EM.ni_ttm_latest(quarters(last), end)
     assert ni == 24e9 and abs((pe_end - last).days) <= 1
 
@@ -38,7 +42,7 @@ def test_ni_ttm_too_old_is_none():
 
 
 def test_yield_from_mcap(monkeypatch):
-    last = (TODAY - pd.Timedelta(days=60)).to_period("Q").end_time.normalize()
+    last = LAST
     monkeypatch.setattr(EM, "load_metrics", lambda m, t, e: quarters(last, value=5.875e9))   # total only
     r = EM.earnings_yield_from_mcap("V", engine=None, market_cap=796e9)
     assert abs(r["earnings_yield"] - 23.5e9 / 796e9) < 1e-12        # 2.95% → P/E ≈ 34
@@ -50,7 +54,7 @@ def test_yield_from_mcap(monkeypatch):
 
 
 def test_prefers_net_income_available_to_common():
-    last = (TODAY - pd.Timedelta(days=60)).to_period("Q").end_time.normalize()
+    last = LAST
     total = quarters(last, value=126e6)
     common = quarters(last, value=101e6).assign(metric=EM.NI_COMMON)
     ni, _, basis = EM.pick_net_income(pd.concat([total, common]), TODAY)

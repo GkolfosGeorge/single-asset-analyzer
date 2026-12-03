@@ -195,7 +195,10 @@ def daily_pe(close: pd.Series, ttm: pd.DataFrame) -> pd.DataFrame:
     eps = m["eps_ttm"].where(~stale).to_numpy()
     res["eps_ttm"] = eps
     res["loss"] = eps <= 0
-    res["pe"] = np.where(eps > 0, close.to_numpy() / eps, np.nan)
+    # np.where computes the division for EVERY day, then keeps the eps > 0 ones;
+    # eps == 0 would print "divide by zero" for a value that is thrown away anyway
+    with np.errstate(divide="ignore", invalid="ignore"):
+        res["pe"] = np.where(eps > 0, close.to_numpy() / eps, np.nan)
     return res
 
 
