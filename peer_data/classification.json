@@ -76,10 +76,6 @@
    "sector": "Utilities",
    "industry": "Utilities - Regulated Electric"
   },
-  "AES": {
-   "sector": "Utilities",
-   "industry": "Utilities - Diversified"
-  },
   "AFL": {
    "sector": "Financial Services",
    "industry": "Insurance - Life"
@@ -230,7 +226,7 @@
   },
   "ARE": {
    "sector": "Real Estate",
-   "industry": "REIT - Office"
+   "industry": "REIT - Healthcare Facilities"
   },
   "ARES": {
    "sector": "Financial Services",
@@ -255,10 +251,6 @@
   "ATO": {
    "sector": "Utilities",
    "industry": "Utilities - Regulated Gas"
-  },
-  "AVB": {
-   "sector": "Real Estate",
-   "industry": "REIT - Residential"
   },
   "AVGO": {
    "sector": "Technology",
@@ -820,10 +812,6 @@
    "sector": "Healthcare",
    "industry": "Biotechnology"
   },
-  "EA": {
-   "sector": "Communication Services",
-   "industry": "Electronic Gaming & Multimedia"
-  },
   "EBAY": {
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail"
@@ -907,10 +895,6 @@
   "EQIX": {
    "sector": "Real Estate",
    "industry": "REIT - Specialty"
-  },
-  "EQR": {
-   "sector": "Real Estate",
-   "industry": "REIT - Residential"
   },
   "EQT": {
    "sector": "Energy",
@@ -1480,10 +1464,6 @@
    "sector": "Consumer Cyclical",
    "industry": "Department Stores"
   },
-  "KVUE": {
-   "sector": "Consumer Defensive",
-   "industry": "Household & Personal Products"
-  },
   "L": {
    "sector": "Financial Services",
    "industry": "Insurance - Property & Casualty"
@@ -1495,10 +1475,6 @@
   "LDOS": {
    "sector": "Technology",
    "industry": "Information Technology Services"
-  },
-  "LEG": {
-   "sector": "Consumer Cyclical",
-   "industry": "Furnishings, Fixtures & Appliances"
   },
   "LEN": {
    "sector": "Consumer Cyclical",
@@ -1665,8 +1641,8 @@
    "industry": "Furnishings, Fixtures & Appliances"
   },
   "MI": {
-   "sector": "Consumer Cyclical",
-   "industry": "Internet Retail"
+   "sector": "Communication Services",
+   "industry": "Internet Content & Information"
   },
   "MIR": {
    "sector": "Industrials",
@@ -1952,10 +1928,6 @@
    "sector": "Technology",
    "industry": "Software - Infrastructure"
   },
-  "PARA": {
-   "sector": "Technology",
-   "industry": "Software - Application"
-  },
   "PAYC": {
    "sector": "Technology",
    "industry": "Software - Application"
@@ -2080,10 +2052,6 @@
    "sector": "Real Estate",
    "industry": "REIT - Industrial"
   },
-  "PSKY": {
-   "sector": "Communication Services",
-   "industry": "Entertainment"
-  },
   "PSX": {
    "sector": "Energy",
    "industry": "Oil & Gas Refining & Marketing"
@@ -2109,10 +2077,6 @@
    "industry": "Semiconductor Equipment & Materials"
   },
   "QCOM": {
-   "sector": "Technology",
-   "industry": "Semiconductors"
-  },
-  "QRVO": {
    "sector": "Technology",
    "industry": "Semiconductors"
   },
@@ -2155,6 +2119,10 @@
   "RJF": {
    "sector": "Financial Services",
    "industry": "Asset Management"
+  },
+  "RKT": {
+   "sector": "Financial Services",
+   "industry": "Mortgage Finance"
   },
   "RL": {
    "sector": "Consumer Cyclical",
@@ -2208,10 +2176,6 @@
    "sector": "Technology",
    "industry": "Electronic Components"
   },
-  "SATS": {
-   "sector": "Financial Services",
-   "industry": "Asset Management"
-  },
   "SB": {
    "sector": "Industrials",
    "industry": "Marine Shipping"
@@ -2260,6 +2224,10 @@
    "sector": "Consumer Defensive",
    "industry": "Packaged Foods"
   },
+  "SKYD": {
+   "sector": "Communication Services",
+   "industry": "Entertainment"
+  },
   "SLB": {
    "sector": "Energy",
    "industry": "Oil & Gas Equipment & Services"
@@ -2275,6 +2243,10 @@
   "SMCI": {
    "sector": "Technology",
    "industry": "Computer Hardware"
+  },
+  "SN": {
+   "sector": "Consumer Cyclical",
+   "industry": "Furnishings, Fixtures & Appliances"
   },
   "SNA": {
    "sector": "Industrials",
@@ -2395,10 +2367,6 @@
   "TE": {
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts"
-  },
-  "TECH": {
-   "sector": "Healthcare",
-   "industry": "Biotechnology"
   },
   "TEL": {
    "sector": "Technology",
@@ -2632,9 +2600,13 @@
    "sector": "Basic Materials",
    "industry": "Building Materials"
   },
+  "VMRK": {
+   "sector": "Real Estate",
+   "industry": "REIT - Residential"
+  },
   "VNO": {
    "sector": "Real Estate",
-   "industry": "REIT - Office"
+   "industry": "REIT - Diversified"
   },
   "VNT": {
    "sector": "Technology",
@@ -2672,6 +2644,10 @@
    "sector": "Healthcare",
    "industry": "Drug Manufacturers - Specialty & Generic"
   },
+  "VYLR": {
+   "sector": "Financial Services",
+   "industry": "Shell Companies"
+  },
   "VZ": {
    "sector": "Communication Services",
    "industry": "Telecom Services"
@@ -2687,10 +2663,6 @@
   "WB": {
    "sector": "Communication Services",
    "industry": "Internet Content & Information"
-  },
-  "WBD": {
-   "sector": "Communication Services",
-   "industry": "Entertainment"
   },
   "WDAY": {
    "sector": "Technology",
@@ -2807,40 +2779,20 @@
   "ZTS": {
    "sector": "Healthcare",
    "industry": "Drug Manufacturers - Specialty & Generic"
-  },
-  "SKYD": {
-   "sector": "Communication Services",
-   "industry": "Entertainment"
-  },
-  "VMRK": {
-   "sector": "Real Estate",
-   "industry": "REIT - Residential"
-  },
-  "VYLR": {
-   "sector": "Financial Services",
-   "industry": "Shell Companies"
-  },
-  "RKT": {
-   "sector": "Financial Services",
-   "industry": "Mortgage Finance"
-  },
-  "SN": {
-   "sector": "Consumer Cyclical",
-   "industry": "Furnishings, Fixtures & Appliances"
   }
  },
  "_failed": {
-  "BBBY": 1797108631.8974597,
-  "FBHS": 1797108631.8974597,
-  "FISV": 1797108631.8974597,
-  "GLD": 1797108631.8974597,
-  "GPS": 1797108631.8974597,
-  "IAC": 1797108631.8974597,
-  "IGT": 1797108631.8974597,
-  "NCR": 1797108631.8974597,
-  "RYI": 1797108631.8974597,
-  "SOV": 1797108631.8974597,
-  "WAI": 1797108631.8974597
+  "BBBY": 1797677487.5159645,
+  "FBHS": 1797677487.5159645,
+  "FISV": 1797677487.5159645,
+  "GLD": 1797677487.5159645,
+  "GPS": 1797677487.5159645,
+  "IAC": 1797677487.5159645,
+  "IGT": 1797677487.5159645,
+  "NCR": 1797677487.5159645,
+  "RYI": 1797677487.5159645,
+  "SOV": 1797677487.5159645,
+  "WAI": 1797677487.5159645
  },
- "_cached_at": 1794555929.6828513
+ "_cached_at": 1797677487.5159645
 }
